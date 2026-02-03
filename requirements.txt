@@ -1,0 +1,5 @@
+# Runtime dependencies for TextureExtractor
+# Optional: tkinterdnd2 - enables drag & drop support on Windows
+# Pillow is used to generate the placeholder icon and (optionally) for image handling
+pillow
+tkinterdnd2
