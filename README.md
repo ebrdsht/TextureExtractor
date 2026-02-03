@@ -29,7 +29,7 @@ Windows distribution
 
 - Download the latest Windows build:
 
-  [Here](https://example.com/TextureExtractor/releases/latest)
+  [Here](https://github.com/ebrdsht/TextureExtractor/tree/main/dist)
 
 ### How it works
 - For each `.jar` selected, the app looks for archive entries whose path contains the folder string you choose (for example, `textures/gui`).
@@ -45,4 +45,5 @@ Notes
 
 License
 MIT — see `LICENSE`.``
+
 
