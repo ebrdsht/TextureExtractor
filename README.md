@@ -1,6 +1,6 @@
 # TextureExtractor
 
-<p align="center"><img src="src/assets/app.png" alt="TextureExtractor icon: paintbrush painting a grass block" width="600" style="display:block;margin:0 auto;"></p>
+<p align="center"><img src="src/assets/app.png" alt="TextureExtractor icon: paintbrush painting a grass block" width="300" style="display:block;margin:0 auto;"></p>
 
 A small local desktop utility (Python + Tkinter) to extract textures from Minecraft mod `.jar` files for use in resource packs.
 
@@ -45,3 +45,4 @@ Notes
 
 License
 MIT — see `LICENSE`.``
+
